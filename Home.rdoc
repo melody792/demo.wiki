@@ -1,0 +1,4 @@
+RxJava学习：https://www.jianshu.com/p/464fa025229e
+
+这里的上游和下游就分别对应着RxJava中的Observable和Observer，它们之间的连接就对应着subscribe()，因此这个关系用RxJava来表示就是：
+
